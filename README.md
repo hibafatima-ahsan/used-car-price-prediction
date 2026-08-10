@@ -1,8 +1,6 @@
-# Used Car Price Prediction using Machine Learning
+#  🚘  Used Car Price Prediction using Machine Learning  🚗
 
-![Car Icon](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/svgs/solid/car.svg)
-
-A realistic supervised machine learning regression project that estimates used-car prices in PKR.
+ A realistic supervised machine learning regression project that estimates used-car prices in PKR.
 
 ## Dataset
 1,800 synthetic but realistic used-car listings representing the Pakistani market.
@@ -56,6 +54,6 @@ used-car-price-prediction/
 ├── .gitignore
 └── README.md
 ```
-## Author
+## Author   🚗 🚘 
 
 **HIBA FATIMA**
