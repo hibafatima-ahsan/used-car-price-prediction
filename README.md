@@ -1,6 +1,6 @@
 # Used Car Price Prediction using Machine Learning
 
-![Tesla](https://cdn.simpleicons.org/tesla)
+![Car Icon](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/svgs/solid/car.svg)
 
 A realistic supervised machine learning regression project that estimates used-car prices in PKR.
 
