@@ -54,3 +54,6 @@ used-car-price-prediction/
 ├── .gitignore
 └── README.md
 ```
+## Author
+
+**HIBA FATIMA**
